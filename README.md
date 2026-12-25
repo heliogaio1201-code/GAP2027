@@ -1,7 +1,7 @@
 # GAP2027
 My professional video editing and graphic design portfolio.
 
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -70,6 +70,7 @@ footer {
 
 <section>
     <h2>Contact Me</h2>
+    78002136
     <p>Contact me for your next project.</p>
 
     <a class="button"
