@@ -1,7 +1,5 @@
 # GAP2027
 My professional video editing and graphic design portfolio.
-
-
 <html lang="en">
 <head>
 <meta charset="UTF-8">
